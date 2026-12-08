@@ -78,6 +78,8 @@ O benchmark recalcula os embeddings de referência e de teste em cada checkpoint
 
 ## Testes
 
+Veja [as fotos dos testes manuais](tests/fotos/README.md). A base de demonstração contém referências de Benjamin, John Lennon, Radija e Cookie, geradas com o extrator ImageNet.
+
 ```bash
 python -m pytest -q
 ```
