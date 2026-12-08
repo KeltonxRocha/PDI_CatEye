@@ -78,7 +78,14 @@ O benchmark recalcula os embeddings de referência e de teste em cada checkpoint
 
 ## Testes
 
-Veja [as fotos de teste por gato](tests/fotos/README.md) e a [galeria de resultados](resultados/README.md). A base de demonstração contém referências de Benjamin, John Lennon, Radija, Cookie e gatos desconhecidos, geradas com o extrator ImageNet.
+A base de demonstração contém referências de Benjamin, John Lennon, Radija, Cookie e gatos desconhecidos, geradas com o extrator ImageNet.
+
+- [Fotos de teste](tests/fotos/) contém 10 fotos da Cookie, uma da Radija e uma de um gato desconhecido. As pastas de Benjamin e John Lennon estão reservadas para fotos inéditas. [Fonte das fotos da Cookie](https://github.com/El-Chiang/CatFace/tree/master/images/cookie)
+- [Resultados](resultados/) reúne as imagens já anotadas para apresentação. Para avaliar o reconhecimento, use fotos originais que ficaram fora do cadastro.
+
+```bash
+python main.py predict-image --input tests/fotos/cookie/12.jpg --output saidas/teste-cookie.png --device cpu
+```
 
 ```bash
 python -m pytest -q
