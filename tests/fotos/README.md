@@ -2,12 +2,13 @@
 
 | Pasta | Conteúdo |
 | --- | --- |
-| `cookie/` | Dez fotos reservadas antes do cadastro, provenientes do [CatFace](https://github.com/El-Chiang/CatFace/tree/master/images/cookie). |
-| `radija/` | Foto original da Radija reservada para teste. |
-| `outra/` | Foto original do gato desconhecido na grama. |
-| `resultados-anteriores/` | Cinco saídas anotadas de testes anteriores, arquivadas para consulta. |
+| [Benjamin](benjamin/) | Aguardando uma foto original para avaliação. |
+| [Cookie](cookie/) | Dez fotos reservadas antes do cadastro, provenientes do [CatFace](https://github.com/El-Chiang/CatFace/tree/master/images/cookie). |
+| [John Lennon](john-lennon/) | Aguardando uma foto original para avaliação. |
+| [Radija](radija/) | Uma foto original reservada para teste. |
+| [Outra](outra/) | Foto original do gato desconhecido na grama. |
 
-As saídas anotadas já têm caixas e rótulos. Para avaliar a aplicação, use as fotos originais. As fotos do Benjamin com o rosto em primeiro plano e com o colar também foram cadastradas após os testes.
+Use fotos originais que ficaram fora do cadastro para avaliar o reconhecimento. As imagens com caixas e rótulos ficam na [galeria de resultados](../../resultados/README.md).
 
 Exemplo de teste a partir da raiz do projeto:
 
